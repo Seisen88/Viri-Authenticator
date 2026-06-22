@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "617067144053",
+    "project_id": "authenticator-app-498216",
+    "storage_bucket": "authenticator-app-498216.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617067144053:android:790e46aa28110f3066293c",
+        "android_client_info": {
+          "package_name": "com.viri.authenticator"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "617067144053-em2elknrmuom8457l0a9q48m5oq0nttj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.viri.authenticator",
+            "certificate_hash": "8b4a29748cf267da48bd202f0c73727138daff8d"
+          }
+        },
+        {
+          "client_id": "617067144053-h299t1vjs9uomdplolladfujl64a4gu7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9zgGe0Dvm3RKUBBC8I9a02xXanBAgaDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "617067144053-h299t1vjs9uomdplolladfujl64a4gu7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "617067144053-fcj8kcuidveqk1og15t24o5u9dk0t3g3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.viri.authenticator"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
